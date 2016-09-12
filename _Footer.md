@@ -1,0 +1,1 @@
+![CPqAM-FIOCRUZ](http://fondation-sanofi-espoir.com/images/ong/logo_fiocruz.gif)
